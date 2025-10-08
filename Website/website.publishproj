@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+***********************************************************************************************
+website.publishproj
+
+WARNING: DO NOT MODIFY this file, it is used for the web publish process.
+
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+***********************************************************************************************
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.30319</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{022c9265-2173-4a33-9718-0610d4978374}</ProjectGuid>
+    <SourceWebPhysicalPath>$(MSBuildThisFileDirectory)</SourceWebPhysicalPath>
+    <SourceWebVirtualPath>/Website</SourceWebVirtualPath>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <SourceWebProject>http://pve.vn</SourceWebProject>
+    <SourceWebMetabasePath>/LM/W3SVC/7/ROOT</SourceWebMetabasePath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <!-- for VS2010 we need to use 10.5 but for VS2012+ we should use VisualStudioVersion -->
+    <WebPublishTargetsVersion Condition=" '$(WebPublishTargetsVersion)' =='' and '$(VisualStudioVersion)' == 10.0 ">10.5</WebPublishTargetsVersion>
+    <WebPublishTargetsVersion Condition=" '$(WebPublishTargetsVersion)'=='' ">$(VisualStudioVersion)</WebPublishTargetsVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(WebPublishTargetsVersion)</VSToolsPath>
+    <_WebPublishTargetsPath Condition=" '$(_WebPublishTargetsPath)'=='' ">$(VSToolsPath)</_WebPublishTargetsPath>
+    <AssemblyFileVersion Condition="'$(AssemblyFileVersion)' == ''">1.0.0.0</AssemblyFileVersion>
+    <AssemblyVersion Condition="'$(AssemblyVersion)' == ''">1.0.0.0</AssemblyVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyAttributes Include="AssemblyFileVersion">
+      <Value>$(AssemblyFileVersion)</Value>
+    </AssemblyAttributes>
+    <AssemblyAttributes Include="AssemblyVersion">
+      <Value>$(AssemblyVersion)</Value>
+    </AssemblyAttributes>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Portal\Common\Portal.Common.vbproj">
+      <Project>{7AA0BE82-CCAC-4A74-822A-CB4A8B496DB7}</Project>
+      <Name>Portal.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\FTBv3-1-6\FreeTextBox3-2005.csproj">
+      <Project>{D6C3C94F-8122-4BF3-87A6-4FCCB3525101}</Project>
+      <Name>FreeTextBox3-2005</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\HttpHandlers\Portal.HttpHandlers.vbproj">
+      <Project>{9A2F0CE6-F7B2-4C66-92FD-DED11E0393C8}</Project>
+      <Name>Portal.HttpHandlers</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\HttpModules\Portal.HttpModules.vbproj">
+      <Project>{00FD9051-09F1-47B3-96A7-B47C7C70FC59}</Project>
+      <Name>Portal.HttpModules</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\Library\Portal.Library.vbproj">
+      <Project>{8644ECE8-ED7F-4002-96E6-C6C49D0EBD3B}</Project>
+      <Name>Portal.Library</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\Logging\Portal.Logging.vbproj">
+      <Project>{7AE5ADFB-EAB6-4141-9330-74831F1095F4}</Project>
+      <Name>Portal.Logging</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\Modules\Portal.Modules.vbproj">
+      <Project>{21C87D9D-A39A-4CBF-9581-5811EF88AB16}</Project>
+      <Name>Portal.Modules</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\Portal.Workflow\Portal.Workflow.vbproj">
+      <Project>{A97018FD-C6FD-415F-B620-34D6C9A022DC}</Project>
+      <Name>Portal.Workflow</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\Provider\Portal.Provider.vbproj">
+      <Project>{EF826CFD-F1E3-42C6-BFC7-B57C098A04EA}</Project>
+      <Name>Portal.Provider</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\UI\Admin\Portal.UI.Admin.vbproj">
+      <Project>{97495C53-4140-4C3C-BCA2-1187510148E1}</Project>
+      <Name>Portal.UI.Admin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\UI\Controls\Portal.UI.Controls.vbproj">
+      <Project>{6425BFD5-7FA5-4B3C-888F-F09B2599BA7B}</Project>
+      <Name>Portal.UI.Controls</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\UI\Core\Portal.UI.vbproj">
+      <Project>{AFB3B52B-9951-4672-B580-12D7CDB24D99}</Project>
+      <Name>Portal.UI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Portal\UI\Modules\Portal.UI.Modules.vbproj">
+      <Project>{919E0849-52BE-4D01-B590-E2EE5DDBFC63}</Project>
+      <Name>Portal.UI.Modules</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TVE\Portal.PVE.vbproj">
+      <Project>{F9491DDA-B4AB-4E49-A23D-C87D1409B794}</Project>
+      <Name>Portal.PVE</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(_WebPublishTargetsPath)\Web\Microsoft.WebSite.Publishing.targets" />
+</Project>

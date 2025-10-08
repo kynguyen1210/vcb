@@ -1,0 +1,97 @@
+app,date,value
+Production item,2018/12/24 00:00,24
+Production item,2018/12/24 01:00,10
+Production item,2018/12/24 02:00,12
+Production item,2018/12/24 03:00,14
+Production item,2018/12/24 04:00,17
+Production item,2018/12/24 05:00,32
+Production item,2018/12/24 06:00,19
+Production item,2018/12/24 07:00,10
+Production item,2018/12/24 08:00,16
+Production item,2018/12/24 09:00,25
+Production item,2018/12/24 10:00,9
+Production item,2018/12/24 11:00,17
+Production item,2018/12/24 12:00,11
+Production item,2018/12/24 13:00,27
+Production item,2018/12/24 14:00,31
+Production item,2018/12/24 15:00,25
+Production item,2018/12/24 16:00,21
+Production item,2018/12/24 17:00,12
+Production item,2018/12/24 18:00,7
+Production item,2018/12/24 19:00,17
+Production item,2018/12/24 20:00,43
+Production item,2018/12/24 21:00,11
+Production item,2018/12/24 22:00,14
+Production item,2018/12/24 23:00,21
+Tool item,2018/12/24 00:00,16
+Tool item,2018/12/24 01:00,12
+Tool item,2018/12/24 02:00,22
+Tool item,2018/12/24 03:00,10
+Tool item,2018/12/24 04:00,7
+Tool item,2018/12/24 05:00,30
+Tool item,2018/12/24 06:00,21
+Tool item,2018/12/24 07:00,10
+Tool item,2018/12/24 08:00,19
+Tool item,2018/12/24 09:00,25
+Tool item,2018/12/24 10:00,29
+Tool item,2018/12/24 11:00,17
+Tool item,2018/12/24 12:00,31
+Tool item,2018/12/24 13:00,20
+Tool item,2018/12/24 14:00,12
+Tool item,2018/12/24 15:00,5
+Tool item,2018/12/24 16:00,36
+Tool item,2018/12/24 17:00,21
+Tool item,2018/12/24 18:00,14
+Tool item,2018/12/24 19:00,20
+Tool item,2018/12/24 20:00,8
+Tool item,2018/12/24 21:00,19
+Tool item,2018/12/24 22:00,14
+Tool item,2018/12/24 23:00,4
+New buy item,2018/12/24 00:00,12
+New buy item,2018/12/24 01:00,18
+New buy item,2018/12/24 02:00,23
+New buy item,2018/12/24 03:00,10
+New buy item,2018/12/24 04:00,29
+New buy item,2018/12/24 05:00,20
+New buy item,2018/12/24 06:00,12
+New buy item,2018/12/24 07:00,24
+New buy item,2018/12/24 08:00,6
+New buy item,2018/12/24 09:00,20
+New buy item,2018/12/24 10:00,27
+New buy item,2018/12/24 11:00,10
+New buy item,2018/12/24 12:00,22
+New buy item,2018/12/24 13:00,29
+New buy item,2018/12/24 14:00,12
+New buy item,2018/12/24 15:00,7
+New buy item,2018/12/24 16:00,5
+New buy item,2018/12/24 17:00,15
+New buy item,2018/12/24 18:00,27
+New buy item,2018/12/24 19:00,7
+New buy item,2018/12/24 20:00,19
+New buy item,2018/12/24 21:00,25
+New buy item,2018/12/24 22:00,14
+New buy item,2018/12/24 23:00,10
+Other item,2018/12/24 00:00,29
+Other item,2018/12/24 01:00,16
+Other item,2018/12/24 02:00,20
+Other item,2018/12/24 03:00,16
+Other item,2018/12/24 04:00,10
+Other item,2018/12/24 05:00,25
+Other item,2018/12/24 06:00,12
+Other item,2018/12/24 07:00,9
+Other item,2018/12/24 08:00,19
+Other item,2018/12/24 09:00,25
+Other item,2018/12/24 10:00,29
+Other item,2018/12/24 11:00,17
+Other item,2018/12/24 12:00,21
+Other item,2018/12/24 13:00,19
+Other item,2018/12/24 14:00,26
+Other item,2018/12/24 15:00,16
+Other item,2018/12/24 16:00,15
+Other item,2018/12/24 17:00,18
+Other item,2018/12/24 18:00,29
+Other item,2018/12/24 19:00,17
+Other item,2018/12/24 20:00,20
+Other item,2018/12/24 21:00,19
+Other item,2018/12/24 22:00,8
+Other item,2018/12/24 23:00,10

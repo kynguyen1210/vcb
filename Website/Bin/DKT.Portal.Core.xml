@@ -1,0 +1,36 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+SV.Portal.Provider
+</name>
+</assembly>
+<members>
+<member name="T:My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="M:SV.Portal.Provider.DataProvider.CBO.FillCollectionPrimitive(System.Data.IDataReader,System.Object)">
+ <summary>
+ KyNX added - 05/09/2007
+ This function is used to create Collection of some primitive Object such as: String, Integer, Int16, Int32, Decimal,...
+ </summary>
+ <param name="dr"></param>
+ <param name="objType"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

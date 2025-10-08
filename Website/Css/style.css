@@ -1,0 +1,1082 @@
+/*-------------------------
+KyNX:- 23/12/2006 
+Comment:
+---------------------------*/
+td 
+{   font-family: Verdana;
+    font-size: 11px; 
+    
+}
+a{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	color: #363636;
+	text-decoration: none;	
+}
+a:link{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: none;
+	color: #363636;
+}
+a:visited{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	color: #363636;
+	text-decoration: none;
+}
+a:hover{
+	font-family: Verdana;
+	font-size:11px;
+	font-weight: normal;
+	color: #363636;
+	font-style:normal;
+	text-decoration: underline;	
+}
+  
+.SiteBrown 
+{   font-family: Verdana Bold, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    color:#B22222}
+	 
+.SiteBrownMini 
+{   font-family: Verdana Bold, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color:#B22222}
+	 
+.SubHead {
+  color: #363636;
+  font-family: verdana;
+  font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+ }
+ .NormalGray 
+{   font-family: Verdana;
+    font-size: 11px; 
+	 font-weight: normal;
+	 color: #363636;
+	 text-decoration: none;
+}
+.NormalSiteBoldMini
+{
+    color:#363636;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:10px;
+}
+A.NormalSiteBoldMini:link
+{
+    color:#363636;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:10px;
+    text-decoration:none;
+}
+
+A.NormalSiteBoldMini:visited
+{
+    color:#363636;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:10px;
+    text-decoration:none;
+}
+A.NormalSiteBoldMini:hover
+{
+    color:#c2c2c2;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:10px;
+    text-decoration:none;
+}
+
+.GridStyleHeader 
+{
+    color:#363636;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:11px;
+    padding:2px;
+    background-color:#FBE49F;
+    text-align:left;
+    border-right: solid 1px #363636;
+    
+    
+}
+.GridStyleHeaderNone 
+{
+    color:#363636;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:10px;
+    
+    background-color:white;
+    text-align:left;
+    border-right: solid 1px #363636;
+    padding-bottom:10px; 
+    text-decoration:noe;
+}
+.GridStyleFooter
+{
+    color:#363636;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:10px;
+    
+    background-color:#F2F2F2;
+    text-align:right;
+    border-right: solid 1px #363636;
+    padding-bottom:10px; 
+    text-decoration:noe;
+}
+.GridStyleRow 
+{
+    background-color:#F2F2F2;
+    
+}
+
+.GridStyleRowEdit 
+{
+    background-color:#E2E2E2;
+    
+}
+
+.GridStyleRowAlt 
+{
+    background-color:white;
+}
+
+UL
+{
+	margin-top:10px;
+	margin-bottom:5px;
+	margin-left: 25px;
+}
+li
+{
+	height: 18px;
+	vertical-align: middle;
+	padding-left: 0px;
+	margin-left: 0px;
+}
+  .Button
+{
+    background-image : url(Images/bg_button.jpg);
+    color  : #363636;
+	font-family: Arial;
+	font-weight: bold;
+    font-size : 11px;
+    padding : 2px;
+    border : #ABB2A6 solid 1px;
+    background-color : white;
+}
+  .Footer 
+{ font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  color: #696969    
+}
+
+.footer_page {
+	background-image: url('Images/footer.gif');
+	background-repeat: repeat-x;
+	height: 58px;
+	width: 100%;
+	text-align: center;
+	font-family: Arial, Helvetica, sans-serif;
+	color: white;
+	font-size: 11px;
+}
+
+a.footer_page_he:link, a.footer_page_he:hover, a.footer_page_he:visited {
+	background-color: Aqua;
+	font-family: Arial, Helvetica, sans-serif;
+	color: white;
+	font-size: 11px;
+	font-weight: bold;
+}
+.LeftMenu_parent {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color:#363636;
+	 background-color: #E8E8E8;
+	 padding-bottom: 5px;
+	 padding-top: 5px;
+	 text-decoration: none;	 
+	 padding-left: 4px;
+	 border-top: #9B9B9B 0px solid ;
+	 border-bottom: #EBEBEB 1px solid 
+} 
+
+.LeftMenu_child_link {
+   
+	 text-decoration: none;
+	 color:#363636
+	 
+} 
+.LeftMenu_child_link:link {
+    text-decoration: none;
+	 color:#363636
+	 
+} 
+
+.LeftMenu_child_link:visited {
+	 text-decoration: none;
+	 color:#363636
+} 
+
+.LeftMenu_child_link:hover {
+   
+	 text-decoration: underline;	 
+	 color:#363636;
+	 font-weight: normal;
+	  
+	 
+} 
+.LeftMenu_child {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: normal;
+    color:#363636;
+	padding-bottom: 5px;
+	padding-top: 5px;
+	padding-left: 16px
+}
+.LeftMenu_child_link_curent {
+   
+	 text-decoration: none;
+	 color:#4E4E4E;
+	 font-weight:bold;	 
+	 
+} 
+.LeftMenu_child_link_curent:visited {
+   
+	 text-decoration: none;
+	 color:#4E4E4E;
+	 font-weight:bold; 
+	 
+}
+.LeftMenu_child_curent {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: normal;
+    color:#363636;
+	background-color: #F4F5F9;
+	border: #A5A5A5 solid 1px  ;
+	border-left: #A5A5A5 solid 1px  ;
+	border-right: #A5A5A5 solid 1px  ;
+	padding-bottom: 4px;		 
+	padding-top: 3px;
+	padding-left: 14px
+} 
+
+.GridStyleHeaderNone 
+{
+    color:#363636;
+    font-family:Verdana;
+    font-weight:bold;
+    font-size:10px;
+    
+    background-color:white;
+    text-align:left;
+    border-right: solid 1px #363636;
+    padding-bottom:10px; 
+    text-decoration:noe;
+}
+
+.TextInput {  
+ font-family: Verdana;
+ font-size: 11px;   
+ color: #2D2E29;
+ border: solid 1px #7f9db9 ;
+ height: 18px;
+ 
+}
+.GroupNav {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color:#373933;
+	 background-color: #E8E8E8;
+	 padding-bottom: 5px;
+	 padding-top: 5px;
+	 text-decoration: none;	 
+	 padding-left: 6px;
+	 border-top: #9B9B9B 0px solid ;
+	 border-bottom: #EBEBEB 1px solid 
+}
+.GroupTitle {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color:#373933;
+	 background-color: #E8E8E8;
+	 padding-bottom: 4px;
+	 padding-top: 1px;
+	 text-decoration: none;	 
+	 padding-left: 4px;
+	 border-top: #9B9B9B 0px solid ;
+	 border-bottom: #EBEBEB 1px solid 
+}
+.TabSelected {
+ color: #363636;
+ font-family: verdana;
+ font-weight: bold;
+  font-size: 11px;  
+  padding-left: 5px;
+ padding-right: 5px;
+  border-right: #CACACA solid 1px;  
+ border-left: #CACACA solid 1px; 
+  border-top: #CACACA solid 1px;  
+  background-color: #FBE49F
+  }  
+  .TabList {
+ color: #363636;
+ font-family: verdana;
+ font-weight: bold;
+  font-size: 11px;  
+  padding-left: 5px;
+ padding-right: 5px;
+  border-right: #CACACA solid 1px;  
+ border-left: #CACACA solid 1px; 
+  border-top: #CACACA solid 1px;  
+
+  background-color: #FCF5DE
+  }
+
+
+.TabListLink {
+ color: #24383C;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+.TabListLink:link {
+ color: #24383C;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+.TabListLink:hover {
+ color: #24383C;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+.TabListLink:visited {
+ color: #24383C;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+
+/* Added by KyNX
+/For Tab 
+*/
+#box_tab_center {
+	MARGIN-BOTTOM: 8px; WIDTH: 100%;
+}
+#box_tab_center .box_tab_boder {
+	BORDER-TOP-WIDTH: 0px; BORDER-RIGHT: #a4aab0 1px solid; FLOAT: left; BORDER-LEFT: #a4aab0 1px solid; WIDTH: 100%; BORDER-BOTTOM: #a4aab0 1px solid
+}
+#tab_item_center {
+	FLOAT: left; WIDTH: 100%; TEXT-ALIGN: center
+}
+#tab_item_center UL {
+	PADDING-RIGHT: 0px; PADDING-LEFT: 0px; FONT-WEIGHT: bold; FONT-SIZE: 13px; PADDING-BOTTOM: 0px; MARGIN: 0px; PADDING-TOP: 0px; FONT-FAMILY: Arial; LIST-STYLE-TYPE: none; TEXT-DECORATION: none
+}
+#tab_item_center LI {
+	PADDING-RIGHT: 0px; DISPLAY: inline; PADDING-LEFT: 0px; BACKGROUND: url(images/tab/tab_center.gif) repeat-x center top; FLOAT: left; PADDING-BOTTOM: 0px; PADDING-TOP: 0px; TEXT-ALIGN: center
+}
+#tab_item_center .left {
+	PADDING-LEFT: 17px;  BACKGROUND: url(images/tab/tab_left.gif) no-repeat left top; FLOAT: left; MARGIN: 0px; COLOR: #5b8ab3; TEXT-DECORATION: none
+}
+#tab_item_center A SPAN {
+	PADDING-BOTTOM: 5px;PADDING-TOP: 4px;PADDING-RIGHT: 17px; DISPLAY: block; PADDING-LEFT: 0px; font-weight: bold; font-family: verdana;font-size: 11px; BACKGROUND: url(images/tab/tab_right.gif) no-repeat right top; COLOR: #565656;  width:100;
+}
+#tab_item_center A:hover SPAN {
+	PADDING-BOTTOM: 5px;COLOR: #363636;font-family: verdana;font-size: 11px; TEXT-DECORATION: none; cursor: hand;
+}
+
+#tab_item_center LI.selected {
+	PADDING-RIGHT: 0px; DISPLAY: inline; PADDING-LEFT: 0px; BACKGROUND: url(images/tab/tab_center_on.gif) repeat-x center top; FLOAT: left;  COLOR: #363636;  TEXT-ALIGN: center
+}
+#tab_item_center LI.selected A SPAN {
+	PADDING-BOTTOM: 5px;PADDING-TOP: 4px;COLOR: #363636;font-family: verdana; font-size: 11px;TEXT-DECORATION: none
+}
+#tab_item_center LI.selected A:hover SPAN {
+	PADDING-BOTTOM: 5px;PADDING-TOP: 4px;COLOR: #363636;font-family: verdana; font-size: 11px; TEXT-DECORATION: none
+}
+
+.co_center {
+	FLOAT: left; BACKGROUND-IMAGE: url(images/tab/co_center.gif); WIDTH: 3px; HEIGHT: 22px
+}
+
+.co_center_full {
+	FLOAT: left; BACKGROUND-IMAGE: url(images/tab/co_center.gif); WIDTH: 100%; HEIGHT: 22px;
+}
+.tabcontent {
+	DISPLAY: none; border:solid 0px white;
+}
+.tabcontent_new
+{
+    padding-top:10px; padding-bottom:5px; padding-left: 5px; padding-right:5px;
+}
+.w_c_tab {
+	MARGIN-TOP: 8px; DISPLAY: inline; FLOAT: left; MARGIN-LEFT: 5px; WIDTH: 370px; MARGIN-RIGHT: 5px
+}
+
+/* End Css for Tab  */
+
+/* Menu Style Sheet */
+/* Main Menu */
+.MainMenu_MenuContainer {
+	background-color: transparent; 
+	border:0px;
+}
+.MainMenu_MenuBar {
+	cursor: pointer; 
+	cursor: hand;
+	height: 25;
+	background-color: Transparent;
+}
+.MainMenu_MenuItem {
+	cursor: pointer; 
+	cursor: hand; 
+	color: black; 
+	border-left: white 0px solid; 
+	border-bottom: white 0px solid; 
+	border-top: white 0px solid; 
+	border-right: white 0px solid;
+	background-color: Transparent;
+}
+.MainMenu_MenuIcon {
+	cursor: pointer; 
+	cursor: hand; 
+	background-color: #FFFFFF; 
+	border-left: #FFFFFF 0px solid; 
+	border-bottom: 0px solid; 
+	border-top: 0px solid; 
+	text-align: center; 
+	width: 15; 
+	height: 22;
+}
+.MainMenu_SubMenu {
+	z-index: 1000; 
+	cursor: pointer; 
+	cursor: hand; 
+	background-color: #FFFFFF; 
+	filter:progid:DXImageTransform.Microsoft.Shadow(color='DimGray', Direction=135, Strength=3); 
+	border-bottom: #FFFFFF 0px solid; 
+	border-left: #FFFFFF 0px solid; 
+	border-top: #FFFFFF 0px solid; 
+	border-right: #FFFFFF 0px solid;
+}
+.MainMenu_MenuBreak {
+	border-bottom: #EEEEEE 0px solid; 
+	border-left: #EEEEEE 0px solid; 
+	border-top: #EEEEEE 0px solid;  
+	border-right: #EEEEEE 0px solid; 
+	background-color: #EEEEEE; 
+	height: 0px;
+}
+.MainMenu_MenuItemSel {
+	cursor: pointer; 
+	cursor: hand; 
+	color: black; 
+	background-color: Transparent;
+	border:0px;
+}
+.MainMenu_MenuArrow {
+	font-size: 9pt; 
+	cursor: pointer; 
+	cursor: hand; 
+	border-right: #FFFFFF 0px solid; 
+	border-bottom: #FFFFFF 0px solid; 
+	border-top: #FFFFFF 0px solid;
+}
+.MainMenu_RootMenuArrow {
+	cursor: pointer; 
+	cursor: hand;
+}
+
+/* Left Menu */
+.LeftMenu_MenuContainer {
+	background-color: transparent; 
+	border:0px;
+}
+.LeftMenu_MenuBar {
+	cursor: pointer; 
+	cursor: hand;
+	height: 22;
+	background-color: Aqua;
+}
+.LeftMenu_MenuItem {
+	cursor: pointer; 
+	cursor: hand; 
+	color: black; 	
+	border-left: white 0px solid; 
+	border-bottom: white 0px solid; 
+	border-top: white 0px solid; 
+	border-right: white 0px solid;
+	background-color: transparent;	
+}
+.LeftMenu_MenuIcon {
+	cursor: pointer; 
+	cursor: hand; 
+	background-color: #FFFFFF; 
+	border-left: #FFFFFF 0px solid; 
+	border-bottom: 0px solid; 
+	border-top: 0px solid; 
+	text-align: center; 
+	width: 15; 
+	height: 22;
+	display: none;
+}
+.LeftMenu_SubMenu {
+	z-index: 1000; 
+	cursor: pointer; 
+	cursor: hand; 
+	background-color: #ffffff;	
+/*	filter:progid:DXImageTransform.Microsoft.Shadow(color='red', Direction=135, Strength=3); */
+	border-bottom: #FFFFFF 0px solid; 
+	border-left: #FFFFFF 0px solid; 
+	border-top: #FFFFFF 0px solid; 
+	border-right: #FFFFFF 0px solid;
+}
+.LeftMenu_MenuBreak {
+	border-bottom: #EEEEEE 0px solid; 
+	border-left: #EEEEEE 0px solid; 
+	border-top: #EEEEEE 0px solid;  
+	border-right: #EEEEEE 0px solid; 
+	background-color: red; 
+	height: 2px;
+}
+.LeftMenu_MenuItemSel {
+	cursor: pointer; 
+	cursor: hand; 
+	border: 0px;
+	color: #363636; 
+	background-color: #dfdfdf;	
+	
+}
+.LeftMenu_MenuArrow {	
+	cursor: pointer; 
+	cursor: hand; 
+	color: red;		
+	border-right: #FFFFFF 0px solid; 
+	border-bottom: #FFFFFF 0px solid; 
+	border-top: #FFFFFF 0px solid;
+	padding-left: 5px;
+	height: 20px;
+}
+.LeftMenu_RootMenuArrow {
+	cursor: pointer; 
+	cursor: hand;	
+	padding-left: 2px;
+}
+
+
+/* Site News StyleSheet*/
+.CategoryTitle {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color:#373933;
+	 padding-bottom: 4px;
+	 padding-top: 1px;
+	 text-decoration: none;	 
+	 padding-left: 4px;
+	 border-top: #9B9B9B 0px solid ;
+	 border-bottom: #EBEBEB 1px solid 
+}
+.NewsTitle {
+   font-family: Verdana;
+   font-size: 9pt;
+	font-weight: bold;
+   color:#000000;
+	text-decoration: none;	 
+}
+a.NewsTitle:link {
+   font-family: Verdana;
+   font-size: 9pt;
+	font-weight: bold;
+   color:#000000;
+}
+a.NewsTitle:Visited {
+   font-family: Verdana;
+   font-size: 9pt;
+	font-weight: bold;
+   color:#004080;
+	text-decoration: none;	 
+}
+
+.HotTitle {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 14px;
+	font-weight: bold;
+   color:#FF4E00;
+	text-decoration: none;	 
+}
+a.HotTitle:link {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 14px;
+	font-weight: bold;
+   color:#FF4E00; 
+}
+a.HotTitle:Visited {
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 14px;
+	font-weight: bold;
+   color:#FF4E00;
+	text-decoration: none;	 
+}
+
+.NewDate
+{   
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #696969;
+}
+.SubTitle
+{
+	 font-family: Verdana;
+    font-size: 11px; 
+	 font-weight: bold;
+	 text-decoration: none;	
+	 color:#004B25;
+}
+.SubNewTitle
+{
+	 font-family: Verdana;
+    font-size: 11px; 
+	 text-decoration: underline;	
+	 color:black;
+}
+NewsNormal{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	color: #004080;
+	text-decoration: none;	
+}
+a.NewsNormal:link{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: none;
+	color: #004080;
+}
+a.NewsNormal:visited{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	color: #004080;
+	text-decoration: none;
+}
+a.NewsNormal:hover{
+	font-family: Verdana;
+	font-size:11px;
+	font-weight: normal;
+	color: #004080;
+	font-style:normal;
+	text-decoration: underline;	
+}
+a.NewsNext:link
+{
+	font-family: Verdana;
+	font-size:11px;
+	font-weight: normal;
+	color: #004080;
+	text-decoration: none;
+}
+a.NewsNext:hover
+{
+	font-family: Verdana;
+	font-size:11px;
+	font-weight: normal;
+	color: #004080;
+	text-decoration: none;
+}
+a.NewsNext:visited
+{
+	font-family: Verdana;
+	font-size:11px;
+	font-weight: normal;
+	color: #004080;
+	text-decoration: none;
+}
+
+/* Site Products StyleSheet*/
+
+.SiteProductNormalTitle
+{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	color: #004080;
+	text-decoration: none;
+}
+a.SiteProductNormalTitle:link
+{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: none;
+	color: #004080;
+}
+a.SiteProductNormalTitle:visited
+{
+	font-family: Verdana;
+	font-size: 11px;
+	font-weight: normal;
+	color: #004080;
+	text-decoration: none;
+}
+a.SiteProductNormalTitle:hover
+{
+	font-family: Verdana;
+	font-size:11px;
+	font-weight: normal;
+	color: #004080;
+	font-style:normal;
+	text-decoration: underline;	
+}
+
+.SiteProductPrice
+{
+	font-family: Verdana;
+    font-size: 11px;
+    font-weight: bold;
+    color:#B22222;
+}
+
+.SiteProductCurrency
+{
+	
+}
+
+.SiteProductImage
+{
+	
+}
+
+.SiteProductNext
+{
+}
+a.SiteProductNext:link
+{
+}
+a.SiteProductNext:hover
+{
+}
+a.SiteProductNext:visited
+{
+}
+HR.SiteProduct
+{
+	height:1px; 
+	color:#CCCCCC;
+}
+
+.SiteProductMain
+{
+	color: #24383C;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+a.SiteProductMain:link
+{
+	color: #24383C;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+a.SiteProductMain:hover
+{
+	color: #914608;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+a.SiteProductMain:visited
+{
+	color: #914608;
+ font-family: Arial;
+ font-weight: bold;
+  font-size: 11px;
+  text-decoration:none;
+}
+
+/*
+	Added by KyNX - 28/09/2007
+*/
+
+/*Style Sheet for Ads Module*/
+.AdsTable
+{	
+	border-spacing:0px;
+	border-collapse:collapse;
+	padding:0px 0px 0px 0px;
+	border:0px;
+	background-color:Gray;
+}
+
+.AdsTable TD
+{
+	border:0px;
+	padding:0px 0px 0px 0px;
+	background-color:White;
+}
+
+.AdsHyperLinkImage
+{	
+	border:solid 0px gray;
+}
+.AdsSeperate
+{
+	height:3px;
+}
+
+/*Style Sheet for FAQ module*/
+.FaqCatTable
+{
+	border:solid 1px gray;	
+}
+
+.FaqCatHeader
+{
+	background-color: inactiveborder;
+}
+.FaqListIndent
+{
+	background-image:url(/Images/OrangeArrow.gif); 
+	background-position:right center; 
+	background-repeat:no-repeat; 
+	width:20px;
+}
+
+.FaqCatList a
+{
+	font-size:14px;
+	font-weight:bold;
+}
+.FaqCatList a:visited
+{
+	font-size:14px;
+	font-weight:bold;
+}
+.FaqCatList a:hover
+{
+	font-size:14px;
+	font-weight:bold;
+}
+.FaqCatListDetailSeperate
+{
+	border-bottom:dotted 1px gray;
+	height:10px;
+	width:100%;
+}
+.FaqListName
+{
+	font-size:14px;
+	color:Black;
+	font-weight:bold;
+}
+.FaqListTable
+{
+	border:solid 1px gray;
+}
+.FaqListTableSeperate
+{
+	border-bottom:dotted 1px gray;
+	text-align:right;
+}
+
+.FaqListQuestion
+{
+	text-decoration:underline;
+}
+.FaqListAnswer
+{
+	font-style:italic;
+	font-weight:bold;
+	text-decoration:underline;
+}
+
+/*Style Sheet for SiteStaff Module*/
+.SiteStaffTable
+{
+	border:solid 0px gray;
+}
+.SiteStaffTable TD
+{
+	border-bottom:dotted 1px gray;
+}
+.SiteStaffIndent
+{
+	background-image:url(/Images/OrangeArrow.gif); 
+	background-position:right center; 
+	background-repeat:no-repeat; 
+	width:20px;
+}
+.SiteStaffLabel
+{
+}
+.SiteStaffValue
+{
+	font-weight:bold;
+}
+
+/*
+	Ended KyNX
+*/
+.Leftmenu_top {
+   background-image: url(images/AdminMenu_Container_top.gif);
+} 
+
+.Leftmenu_bottom {
+   background-image: url(images/AdminMenu_Container_bottom.gif);
+} 
+
+.Leftmenu_right {
+    
+   background-image: url(images/AdminMenu_Container_right.gif);
+} 
+
+/*=== Creat by SonNT16 ===*/
+/*===============================*/
+/*--- Xay dung Stye chuan -----*/
+/*=====Thong tin thanh vien===*/
+.header_page_title, .header_page_title:link, .header_page_title:hover, .header_page_title:visited{
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #202020;
+}
+
+.header_page_title_bold, .header_page_title_bold:link, .header_page_title_bold:hover, .header_page_title_bold:visited {
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #3E3E3E;	
+	font-weight: bold;
+}
+
+/*====Menu ngang ===*/
+
+.menu_item {
+	background-image: url('Images/Menu_BG.gif');
+	background-repeat: no-repeat;	
+	height: 35px;
+}
+
+.menu_text, .menu_text:link, .menu_text:visited, .menu_text:hover {
+	font-family: Arial;
+	color: #ffffff;
+	font-size: 11px;	
+	padding-left: 10px;	
+
+}
+ 
+.menu_separate {
+	width: 9px;
+}
+/*=============Danh muc san pham ===========*/
+.ItemParent {
+	border-left: solid 13px #242c39;
+	border-right: solid 11px #242c39;
+	height: 24px;
+	width: 100%;
+	text-align: left;
+}
+
+.LeftParent {
+	width: 23px;
+	background-image: url('Images/arrow.gif');
+	background-repeat: no-repeat;
+}
+
+.LeftParentSelected {
+	width: 23px;
+	background-image: url('Images/arrow.gif');
+	background-repeat: no-repeat;
+}
+
+.ContentParent:link, .ContentParent:hover, .ContentParent:visited {
+	font-family: Arial;
+	font-size: 11px;
+	color: #FFFFFF;
+}
+
+.ContentParentSelected:link, .ContentParentSelected:hover, .ContentParentSelected:visited {
+	font-family: Arial;
+	font-size: 11px;
+	color: #FFFFFF;
+}
+
+
+.RightParent {
+
+}
+
+.Separator {
+	background-image: url('Images/sepdanhmuc.gif');
+	background-repeat: repeat-x;
+	width: 100%;
+	height: 3px;
+	border-left: solid 13px #242c39;
+	border-right: solid 11px #242c39;	
+}
+
+/*==========Bau chon ====*/
+.Button {
+	
+}
+
+/*========Thong ke ===========*/
+.UserOnlineTable {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;	
+}
+.UserOnlineIndent {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+}
+
+.UserOnlineLabel {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+}
+.UserOnlineValue {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #FFFFFF;
+	font-weight: bold;
+	padding-left: 10px;
+}
+.search_text {
+	font-family: Arial;
+	font-size: 11px;
+	color: #434343;
+	font-weight: bold;
+}
+
+.search_input {
+	border: solid 1px #cecece;
+}

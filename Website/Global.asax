@@ -1,0 +1,1 @@
+<%@ Application Inherits="SV.Portal.Global, SV.Portal.Common" Language="VB" %>

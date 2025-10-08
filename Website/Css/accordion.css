@@ -1,0 +1,8 @@
+.accordionWrapper{display:inline-block; background-color:#fff; overflow:hidden;font-family:Arial;font-size:11px;}
+.accordionWrapper img{vertical-align:top; border:0; margin:0; padding:0}
+.accordionWrapper div{display:inline; float:left; margin:auto;}
+.accordionWrapper div.title{padding-left:5px;padding-top:3px;color:#595959;font-weight:bold;cursor:pointer;width:248px;background:url('/Images/bgtitleva.gif') repeat-x; border:1px solid #d3d3d3;}
+.accordionWrapper div.content{color:#333; padding:5px; display:none;width:243px;text-align:justify;border-left:1px solid #d3d3d3;border-right:1px solid #d3d3d3;border-bottom:1px solid #d3d3d3;}
+.accordionWrapper .abstract{color:#333; padding-left:5px; text-align:justify;font-family:Arial;font-size:11px;}
+.accordionWrapper .link {color:#1f527b; text-decoration:underline;}
+#accordion .title {height:auto;}

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Portal.SSOlib
+</name>
+</assembly>
+<members>
+<member name="T:SSOlib.Portal.SSOLib.UriUtil">
+	<summary>
+ Summary description for UriUtil
+ </summary>
+</member><member name="P:SSOlib.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:SSOlib.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:SSOlib.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="T:SSOlib.Portal.SSOLib.SessionAPI">
+	<summary>
+ Summary description for SessionAPI
+ </summary>
+</member><member name="P:SSOlib.Portal.SSOLib.PrivatePage.CurrentUser">
+	<summary>
+ The Currently logged in user in the system
+ </summary>
+</member><member name="M:SSOlib.Portal.SSOLib.PrivatePage.Logout">
+	<summary>
+ Logs out the current user
+ </summary>
+</member><member name="T:SSOlib.Portal.SSOLib.PrivatePage">
+	<summary>
+ Summary description for BasePage
+ </summary>
+</member>
+</members>
+</doc>

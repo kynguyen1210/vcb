@@ -1,0 +1,63 @@
+
+/* STYLE FOR CONTENT */
+#chungkhoan {padding:0.1em 0em;}
+#giavang {padding:0.3em 0em;}
+#tygia {padding:0.3em 0em;}
+.cstockTabs div .dateStock {color:#333;font-family:Arial;font-weight:bold;font-size:10px;padding-left:5px;height:15px;margin-top:3px;}
+.cstockTabs div .chiSo {color:#333;font-family:Arial;font-size:11px;padding:5px 0px;}
+.cstockTabs div .chiSock {color:#000;font-weight:bold;font-family:Arial;font-size:13px;}
+.cstockTabs div .KLGD {color:#333;font-family:Arial;font-size:11px;height:17px;}
+
+/* STOCK TABS */
+.cstockTabs {
+border:0px solid #d2d2d2;
+color:#111111;
+margin:0px 0 0px 0;
+width:258px;
+-moz-border-radius: 0px 0px 5px 5px;
+margin-top:0px;
+}
+.cstockTabs ul, .usual li {
+margin:0;
+padding:0;
+width:auto;
+}
+.cstockTabs li {
+float:left;
+list-style:none outside none;
+}
+.cstockTabs ul a {
+background:none repeat scroll 0 0 #b3b3b3;
+color:#fff;
+display:block;
+font:10px Verdana;
+margin:1px 1px 1px 0;
+padding:0.5em 1.4em;
+text-decoration:none !important;
+font-family:Arial;
+font-size:11px;
+font-weight:bold;
+}
+.cstockTabs ul a:hover {
+background:none repeat scroll 0 0 #8c8d8e;
+color:#fff;
+font-family:Arial;
+font-size:11px;
+font-weight:bold;
+}
+.cstockTabs ul a.selected {
+background:none repeat scroll 0 0 snow;
+border-bottom:1px solid snow;
+color:#3b60af;
+cursor:default;
+margin-bottom:0;
+font-family:Arial;
+font-size:11px;
+font-weight:bold;
+}
+.cstockTabs div {
+background:#fff;
+clear:left;
+font-family:Arial;
+font-size:11px;
+}

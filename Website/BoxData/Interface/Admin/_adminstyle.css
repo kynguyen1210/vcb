@@ -1,0 +1,169 @@
+﻿
+#toolbox{height:34px;padding:5px; padding-left:10px; padding-right:0px;
+     background:url('/images/bg_toolbox.png');
+     color:#fff; margin-top:3px;
+         
+}
+
+.Icon-32-Add{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/new.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Apply{width:14px; height:18px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/save.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Archive{width:14px; height:15px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/edit2.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Back{width:14px; height:15px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/back.gif'); background-position:top left;cursor:pointer;}
+.Icon-32-Cancel{width:16px; height:14px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/close.gif'); background-position:top left;cursor:pointer;}
+.Icon-32-Copy{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/copy.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Config{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/config.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Custom{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/custom.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Delete{width:12px; height:13px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/mini_delete.gif'); background-position:top left;cursor:pointer;}
+.Icon-32-Edit{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/edit.gif'); background-position:top left;cursor:pointer;}
+.Icon-32-Help{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/help.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Headline{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/w_restore.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Move{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/move.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Save{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/save.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Send{width:16px; height:16px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/send.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Pending{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon_stop2.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Publish{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon_publish.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Review{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon_review.png'); background-position:top left;cursor:pointer;}
+.Icon-32-UnReview{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon_unreview.png'); background-position:top left;cursor:pointer;}
+.Icon-32-UnArchive{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon_stop2.png'); background-position:top left;cursor:pointer;}
+.Icon-32-UnPublish{width:16px; height:16px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon_stop.png'); background-position:top left;cursor:pointer;}
+
+#toolbox .header{font-size:14px; font-weight:bold;color:#fff; font-family:Arial;}
+#toolbox .header img{vertical-align:middle;}
+.admin_toolbox{	
+}
+table.toolbar { border-collapse: collapse; padding: 0; margin: 0;	 }
+table.toolbar td { padding: 1px 1px 1px 4px; text-align: center; color: #fff; font-family:Tahoma; font-size:11px; font-weight:bold;}
+table.toolbar td.spacer  { width: 10px; }
+table.toolbar td.divider { border-right: 1px solid #eee; width: 5px; }
+
+table.toolbar span { float: none; margin: 0 auto; display: block; font-family:Arial; font-weight:bold; }
+
+table.toolbar a {
+   display: block; float: left;
+	white-space: nowrap;
+	padding: 1px 5px;
+	cursor: pointer;
+	color:#0B55C4;
+}
+
+table.toolbar a:hover {
+	text-decoration: none;
+	color: #a80000;
+}
+
+.Notice-Info {background:url('/images/notice-info.png') no-repeat 6px 2px;background-color:#C3D2E5; color:#0055BB; font-size:11px; font-family:Arial;
+              border-top:solid 3px #84A7DB; border-bottom:solid 3px #84A7DB;padding:10px; padding-left:40px;margin-bottom:5px;}
+.Notice-Warning {background:url('/images/notice-warning.png') no-repeat 6px 2px;background-color:#EFE7B8; color:#c00; font-family:Arial; font-size:11px;
+                 border-top:solid 3px #F0DC7E; border-bottom:solid 3px #F0DC7E;padding:10px; padding-left:40px;margin-bottom:5px;}
+.Notice-Exception,.Notice-Fatal {background:url('/images/notice-exception.png') no-repeat 6px 2px;background-color:#E6C0C0; color:#c00;
+                                 border-top:solid 3px #DE7A7B; border-bottom:solid 3px #DE7A7B;padding:10px;font-size:11px; font-family:Arial;
+                                  padding-left:40px;margin-bottom:5px;}
+
+label {
+    font-weight: normal;
+    color: #333; margin-right:5px;
+}
+input {
+    margin-right: 3px;
+}
+#main { padding:3px;
+}
+td, th {
+    padding: 2px;
+}
+.navbar {
+    margin-bottom: 0px;
+}
+#submenu {
+    margin:0px;
+    padding:0px;
+
+}
+    #submenu ul {
+        list-style: none outside none; display:inline;
+        
+    }
+        #submenu ul li {
+            display:inline; width:200px;
+        }
+.container {
+    width: 100%;
+}
+#list_users ul,#search_users ul {
+    padding:0px;
+    margin:0px;
+     list-style:none outside none;
+}
+    #list_users ul li,#search_users ul li {
+        list-style:none outside none;
+        display:block; height:25px; width:90%; padding:3px; border-bottom: 1px dotted #C3D2E5;
+    }
+        #list_users ul li .list_username, #search_users ul li .list_username {
+            width:200px; overflow:hidden; font-weight:bold;border-right:0px; float:left; margin:0px; 
+        }
+         #list_users ul li .list_email,  #search_users ul li .list_email {
+            width:250px; overflow:hidden; border-right:0px; float:left; margin:0px;
+        }
+        #list_users ul li .list_delete,#search_users ul li .list_delete {
+            width:60px; overflow:hidden; border-right:0px; float:left; margin:0px;
+        }
+
+.signinbox {
+    margin:0px auto;
+    width:400px;
+}
+.login_header {
+    text-align:center;
+     font-family:Arial;
+     font-size:16px; font-weight:bold;
+      margin-bottom:10px;
+}
+.form-control {
+    height:25px; margin:2px; padding:2px;
+}
+.btn {
+    height:30px; margin:2px; padding:3px; padding-left:10px; padding-right:10px;
+}
+.div-box {
+    margin:0px auto;    
+}
+.changepass-box {
+    width:600px;
+    background:#b9e1c3;
+    border-radius:5px;
+    padding:20px;
+}
+.container-fluid {
+    background:#eee;
+    color:#333;
+}
+.nav >li >a {
+    padding:10px;
+    margin:0px;
+    color:#fff;
+    font-weight:bold;
+}
+.navbar-nav > li > a {
+    padding:10px;
+}
+.dropdown {
+     background:#0055BB;
+}
+.navbar-brand {
+    margin:0px;
+    padding:7px 10px;
+    background:#0B55C4; color:#fff;
+}
+.nav {
+    background:#0055BB;
+    height:40px;
+    margin:0px;
+    padding:0px;
+    padding-left:30px;
+}
+    .nav > li > a:hover {
+        color:#333;
+    }
+td, th {
+    padding:4px;
+}

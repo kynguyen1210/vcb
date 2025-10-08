@@ -1,0 +1,115 @@
+/*Reset CSS*/
+html {margin-bottom: 0px;height: 100%!important;height: auto;}
+:link,:visited {text-decoration:none;}
+html,body,div,
+ul,ol,li,dl,dt,dd,
+form,fieldset,input,textarea,
+h1,h2,h3,h4,h5,h6,pre,code,p,blockquote,hr,
+th,td {margin:0;padding:0;}
+h1,h2,h3,h4,h5,h6 {font-size:100%;font-weight:normal}
+table {border-spacing:0;}
+fieldset,img,abbr,acronym {border:0;}
+address {font-style:normal;}
+ol,ul {list-style:none;}
+caption,th {text-align:left;}
+q:before,q:after {content:'';}
+a {text-decoration:underline;outline:none;}
+hr {border:0;height:1px;background-color:#000;color:#000;}
+a img,:link img,:visited img {border:none;}
+/*Common Class*/
+body {font-size:62.5%; width:100%; height:100%; background: url(../images/site_bgr.gif) repeat; font-family:Arial, Helvetica, sans-serif;}
+
+.float_right {float: right;}
+.float_left {float: left;}
+.clear_both {clear: both;height: 0;}
+.clearfix:after {
+    content: ".";
+    display: block;
+    height: 0;
+    clear: both;
+    visibility: hidden;
+}.clearfix {display: inline-table;}
+* html .clearfix {
+height:1%;
+}
+*+html .clearfix {
+height:1%;
+}
+.clearfix {
+display:block;
+}
+
+/*Main page style*/
+#main_page{width: 980px; color:#0033CC; margin:0 auto; font-size:1.2em}
+
+/*Header style*/
+#header{}
+.login{ text-align:right; padding-right:20px; color:#FFF; margin:10px 0px}
+.login a{ color:#FFF}
+.login a:hover{ color:#FFF; text-decoration:none; font-weight:bold}
+
+.main_logo{ float:left; padding-left:40px; padding-top:10px}
+.top_banner{ float:right}
+
+.search_bar{ margin: 10px 0px}
+.search_submit{ float:right; margin-left:10px; _margin-left:5px}
+#search_submit{ background:url(../images/search_btt.gif) no-repeat; width:71px; height:24px; border:none; cursor:pointer}
+.search_input{ float:right; margin-left:5px}
+.search_input input{ border:1px solid #b5b5b5; width:150px; height:14px; font-size:11px; padding:4px; outline:none; -moz-border-radius-topleft:5px;-moz-border-radius-topright:5px;-webkit-border-top-right-radius: 5px;-webkit-border-top-left-radius: 5px;border-top-right-radius:5px;border-top-left-radius:5px; -moz-border-radius-bottomleft:5px;-moz-border-radius-bottomright:5px;-webkit-border-bottom-right-radius: 5px;-webkit-border-bottom-left-radius: 5px;border-bottom-right-radius:5px;border-bottom-left-radius:5px; color:#4d4d4d}
+.search_title{ float:right}
+.search_option{ float:right; margin-left:3px}
+.search_option select{border:1px solid #b5b5b5; width:110px; height:24px; font-size:10px; padding:3px; outline:none; -moz-border-radius-topleft:5px;-moz-border-radius-topright:5px;-webkit-border-top-right-radius: 5px;-webkit-border-top-left-radius: 5px;border-top-right-radius:5px;border-top-left-radius:5px; -moz-border-radius-bottomleft:5px;-moz-border-radius-bottomright:5px;-webkit-border-bottom-right-radius: 5px;-webkit-border-bottom-left-radius: 5px;border-bottom-right-radius:5px;border-bottom-left-radius:5px; color:#a5a5a5}
+.search_option option{ font-size:10px; color:#a5a5a5; padding:3px}
+
+/*For IE6 style*/
+#search_submit{ _background:url(../images/search_btt_ie.gif) no-repeat; _height:19px;}
+.search_input input{ _height:12px; _padding:2px}
+/*Menu style*/
+#menu{ width:100%; height:36px; background:url(../images/menu_bgr.gif) repeat-x}
+#menu div{ float:left}
+.menu_line{ background:url(../images/menu_line.gif) no-repeat; width:1px; height:21px}
+.menu_item{}
+.menu_active{ color:#000}
+.menu_item a{ color:#FFF; font-family:"Times New Roman", Times, serif; font-size:14px}
+.menu_item a:hover{ color:#000; text-decoration:none}
+
+.menu1 a{ display:block; width:99px; height:31px; background:url(../images/menu1.gif) no-repeat}
+.menu1 a:hover{ display:block; width:99px; height:31px; background:url(../images/menu1.gif) no-repeat 0px -31px}
+.menu1 a.active{background:url(../images/menu1.gif) no-repeat 0px -31px}
+.menu2 a{ display:block; width:122px; height:31px; background:url(../images/menu2.gif) no-repeat}
+.menu2 a:hover{ display:block; width:122px; height:31px; background:url(../images/menu2.gif) no-repeat 0px -31px}
+.menu2 a.active{background:url(../images/menu2.gif) no-repeat 0px -31px}
+.menu3 a{ display:block; width:123px; height:31px; background:url(../images/menu3.gif) no-repeat}
+.menu3 a:hover{ display:block; width:123px; height:31px; background:url(../images/menu3.gif) no-repeat 0px -31px}
+.menu3 a.active{background:url(../images/menu3.gif) no-repeat 0px -31px}
+
+.menu4 a{ display:block; width:135px; height:31px; background:url(../images/menu4.gif) no-repeat}
+.menu4 a:hover{ display:block; width:135px; height:31px; background:url(../images/menu4.gif) no-repeat 0px -31px}
+.menu4 a.active{background:url(../images/menu4.gif) no-repeat 0px -31px}
+.menu5 a{ display:block; width:136px; height:31px; background:url(../images/menu5.gif) no-repeat}
+.menu5 a:hover{ display:block; width:136px; height:31px; background:url(../images/menu5.gif) no-repeat 0px -31px}
+.menu5 a.active{background:url(../images/menu5.gif) no-repeat 0px -31px}
+.menu6 a{ display:block; width:138px; height:31px; background:url(../images/menu6.gif) no-repeat}
+.menu6 a:hover{ display:block; width:138px; height:31px; background:url(../images/menu6.gif) no-repeat 0px -31px}
+.menu6 a.active{background:url(../images/menu6.gif) no-repeat 0px -31px}
+.menu7 a{ display:block; width:108px; height:31px; background:url(../images/menu7.gif) no-repeat}
+.menu7 a:hover{ display:block; width:108px; height:31px; background:url(../images/menu7.gif) no-repeat 0px -31px}
+.menu7 a.active{background:url(../images/menu7.gif) no-repeat 0px -31px}
+.menu8 a{ display:block; width:119px; height:31px; background:url(../images/menu8.gif) no-repeat}
+.menu8 a:hover{ display:block; width:119px; height:31px; background:url(../images/menu8.gif) no-repeat 0px -31px}
+.menu8 a.active{background:url(../images/menu8.gif) no-repeat 0px -31px}
+
+/*Submenu style*/
+.submenu{ z-index:999; position:relative; float:left; top:-5px}
+.submenu_inner{ position:absolute; background-color:#616161}
+.submenu li{ margin: 0px 5px; border-bottom: 1px solid #747474; width:125px}
+.submenu li a{ padding:5px 10px; display:block; color:#FFF}
+.submenu li a:hover{ color:#fca35d}
+
+/*Page style*/
+#page{ background-color:#FFF; width:970px; padding:0px 5px}
+
+/*Footer style*/
+#footer{ height:60px; background-color:#7d7d7d; color:#FFF; text-align:center; padding-top:30px}
+#footer a{ color:#FFF}
+#footer a:hover{ color:#e76c19; text-decoration:none}

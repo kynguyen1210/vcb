@@ -1,0 +1,92 @@
+﻿#example {border: 1px solid #ccc;width:250px;margin-top:3px;}
+.stockTabs { 
+   background-color: #eee; 
+   border-bottom: 1px solid #ccc; 
+   list-style: none;
+   margin: 0; 
+   padding: 0;
+   padding-left:1px;
+   padding-right:1px;
+}
+.stockTabs:after { 
+   display: block; 
+   clear: both; 
+   content: " "; 
+}
+
+.stockTabs li {
+   float: left; 
+   margin: 0 1px 0 0px; 
+}
+.stockTabs a {
+   display: block; 
+   position: relative; 
+   top: 1px; 
+   border: 1px solid #ccc;
+   border-bottom: 0; 
+   z-index: 2; 
+   padding: 2px 9px 3px; 
+   color: #00589B; 
+   text-decoration: none;
+   white-space: nowrap;
+}
+.stockTabs a:focus,
+.stockTabs a:active { 
+   outline: none; 
+}
+.stockTabs a:hover,
+.stockTabs a:focus,
+.stockTabs a:active { 
+   background: #fff; 
+   cursor: pointer; 
+}
+.ui-stocktabs-selected a { 
+   background-color: #fff; 
+   color: #00589B; 
+   font-weight: bold; 
+   padding: 3px 11px 1px; 
+   border-bottom: 1px solid #fff; 
+   
+   margin-bottom: -1px; 
+   overflow: visible;
+}
+.ui-stocktabs-hide { 
+   display: none; 
+   background-color: #fff 
+}
+.ui-stocktabs-panel {
+   padding: 0.5em;
+}
+.ui-tabs-paging-next { 
+   float: right !important;
+}
+.ui-tabs-paging-prev a,
+.ui-tabs-paging-next a {
+   display: block; 
+   position: relative; 
+   top: 1px; 
+   border: 0;
+   z-index: 2; 
+   padding: 0px; 
+   color: #444; 
+   text-decoration: none;
+   background: #eee; 
+   cursor: pointer;
+}
+.ui-tabs-paging-next a:hover,
+.ui-tabs-paging-next a:focus,
+.ui-tabs-paging-next a:active,
+.ui-tabs-paging-prev a:hover,
+.ui-tabs-paging-prev a:focus,
+.ui-tabs-paging-prev a:active { 
+   background: #eee; 
+}
+.ui-tabs-paging-disabled {
+   visibility: hidden;
+}
+
+/* STYLE FOR CONTENT */
+#example .dateStock {color:#333;font-family:Arial;font-weight:bold;font-size:10px;padding-left:5px;height:15px;margin-top:3px;}
+#example .chiSo {color:#333;font-family:Arial;font-size:11px;padding:5px 0px;}
+#example .chiSock {color:#000;font-weight:bold;font-family:Arial;font-size:13px;}
+.KLGD {color:#333;font-family:Arial;font-size:11px;height:17px;}

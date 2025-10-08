@@ -1,0 +1,5 @@
+[
+  {"title":"Actual cost","subtitle":"VND, in milion","ranges":[150,225,300],"measures":[220,270],"markers":[250]},
+  {"title":"Planning Cost","subtitle":"VND, in milion","ranges":[200,250,300],"measures":[210,230],"markers":[26]},
+  {"title":"Difference","subtitle":"VND, milion","ranges":[-50,0,50],"measures":[0,20],"markers":[55]}
+]

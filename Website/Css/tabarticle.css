@@ -1,0 +1,35 @@
+﻿div.arttabs > UL.tabNavigation {
+		    list-style: none;
+		    margin: 0;
+		    padding: 0;
+		}
+
+		div.arttabs > UL.tabNavigation LI {
+		    display: inline;
+		}
+
+		div.arttabs > UL.tabNavigation LI A {
+		    padding: 0px 5px 0px 5px;
+		    color: #363636;
+		    text-decoration: none;
+		    font-weight:bold;
+		}
+
+		div.arttabs > UL.tabNavigation LI A.selected{
+		    border-bottom:#d3d3d3 3px solid;
+		    font-weight:bold;
+		    color:#9e0000;
+		}
+		
+		div.arttabs > UL.tabNavigation LI A:focus {
+			outline: 0;
+		}
+
+		div.arttabs > div {
+			padding: 0px;
+			margin-top: 3px;
+		}
+		
+		#first {border-top:#d3d3d3 1px solid;}
+		
+		#second {border-top:#d3d3d3 1px solid;}

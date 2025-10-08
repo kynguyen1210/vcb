@@ -1,0 +1,3 @@
+﻿.Notice-Info {background:url('/images/notice-info.png') no-repeat 6px 2px;background-color:#C3D2E5; color:#0055BB;font-weight:bold; border-top:solid 3px #84A7DB; border-bottom:solid 3px #84A7DB;padding:10px; padding-left:40px;margin-bottom:5px;}
+.Notice-Warning {background:url('/images/notice-warning.png') no-repeat 6px 2px;background-color:#EFE7B8; color:#c00;font-weight:bold; border-top:solid 3px #F0DC7E; border-bottom:solid 3px #F0DC7E;padding:10px; padding-left:40px;margin-bottom:5px;}
+.Notice-Exception,.Notice-Fatal {background:url('/images/notice-exception.png') no-repeat 6px 2px;background-color:#E6C0C0; color:#c00;font-weight:bold; border-top:solid 3px #DE7A7B; border-bottom:solid 3px #DE7A7B;padding:10px; padding-left:40px;margin-bottom:5px;}

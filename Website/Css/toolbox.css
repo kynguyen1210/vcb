@@ -1,0 +1,48 @@
+﻿#toolbox{height:50px;padding:5px;}
+.Icon-32-Add{width:32px; height:32px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-new.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Apply{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-apply.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Archive{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-archive.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Back{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-back.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Cancel{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-cancel.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Copy{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-copy.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Custom{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-custom.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Delete{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-delete.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Edit{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-edit.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Help{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-help.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Move{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-move.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Save{width:32px; height:32px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-save.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Send{width:32px; height:32px; border:0px;background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-send.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Publish{width:32px; height:32px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-publish.png'); background-position:top left;cursor:pointer;}
+.Icon-32-Review{width:32px; height:32px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-review.png'); background-position:top left;cursor:pointer;}
+.Icon-32-UnArchive{width:32px; height:32px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-unarchive.png'); background-position:top left;cursor:pointer;}
+.Icon-32-UnPublish{width:32px; height:32px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-unpublish.png'); background-position:top left;cursor:pointer;}
+.Icon-32-UnReview{width:32px; height:32px; border:0px; background-color:Transparent; background-image:url('/Images/Toolbox/icon-32-unreview.png'); background-position:top left;cursor:pointer;}
+
+#toolbox .header{font-size:18px; font-weight:bold;color:#666;}
+#toolbox .header img{vertical-align:middle;}
+
+table.toolbar { border-collapse: collapse; padding: 0; margin: 0;	 }
+table.toolbar td { padding: 1px 1px 1px 4px; text-align: center; color: #666; height: 48px; }
+table.toolbar td.spacer  { width: 10px; }
+table.toolbar td.divider { border-right: 1px solid #eee; width: 5px; }
+
+table.toolbar span { float: none; width: 32px; height: 32px; margin: 0 auto; display: block; }
+
+table.toolbar a {
+   display: block; float: left;
+	white-space: nowrap;
+	border: 1px solid #fbfbfb;
+	padding: 1px 5px;
+	cursor: pointer;
+	color:#0B55C4;
+}
+
+table.toolbar a:hover {
+	border-left: 1px solid #eee;
+	border-top: 1px solid #eee;
+	border-right: 1px solid #ccc;
+	border-bottom: 1px solid #ccc;
+	text-decoration: none;
+	color: #0B55C4;
+}
+

@@ -1,0 +1,177 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+SV.Portal.UI
+</name>
+</assembly>
+<members>
+<member name="T:My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="T:SV.Portal.UI.AltScriptManager">
+ <summary>
+ A ScriptManager control that doesn't impose the MicrosoftAjax dependency or add ASP.NET Ajax startup scripts.
+ Base on: http://weblogs.asp.net/bleroy/archive/2008/07/07/using-scriptmanager-with-other-frameworks.aspx
+ </summary>
+</member>
+<member name="F:SV.Portal.UI.CachedPortalModuleBase.CacheOutputType">
+ <summary>
+ Determind where to store cache: Memory (1) or File (2)
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.ModuleSettingBase.ModuleId">
+ <summary>
+ ModuleId của ModuleSetting
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.ModuleSettingBase.SettingModuleId">
+ <summary>
+ ModuleId của module được setting bởi moduleSetting có ModuleId = <see cref="P:SV.Portal.UI.ModuleSettingBase.ModuleId"></see>
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:SV.Portal.UI.ModuleSettingBase.UpdateAllSettings">
+ <summary>
+ Update ModuleSetting, dùng cho hàm UpdateModuleSetting
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:SV.Portal.UI.NotificationInfo">
+ <summary>
+ Lớp chứa thông tin thông báo
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:SV.Portal.UI.NotificationInfo.MessageType">
+ <summary>
+ Các kiểu message
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.NotificationInfo.Type">
+ <summary>
+ Kiểu Message
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.NotificationInfo.Message">
+ <summary>
+ Nội dung Message
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:SV.Portal.UI.NotificationStore">
+ <summary>
+ Lớp này thực hiện việc lưu các thông báo tạm thời vào session
+ Sau khi được lấy ra, toàn bộ thông tin này sẽ được xóa để giải
+ phóng bộ nhớ
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:SV.Portal.UI.NotificationStore.Add(SV.Portal.UI.NotificationInfo)">
+ <summary>
+ Thêm một thông báo vào trong session
+ </summary>
+ <param name="objInfo"></param>
+ <remarks></remarks>
+</member>
+<member name="M:SV.Portal.UI.NotificationStore.GetMessage">
+ <summary>
+ Lấy các thông báo ra
+ Sau khi lấy ra thì xóa trong session để giải phóng bộ nhớ
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.PortalModuleBase.SiteKeyWords">
+ <summary>
+ Meta data: Keywords
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.PortalModuleBase.SiteDescription">
+ <summary>
+ Meta data: Description
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.PortalModuleBase.SiteCanonical">
+ <summary>
+ Link data: Canonical
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.PortalModuleBase.SiteRss">
+ <summary>
+ Link data: Rss
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.PortalModuleBase.SiteRssTitle">
+ <summary>
+ Link data: RssTitle
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.ToolboxActionInfo.ClientScriptEvent">
+ <summary>
+ Các Event như OnClick, OnChange, OnFocus,...
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="P:SV.Portal.UI.ToolboxActionInfo.ClientScript">
+ <summary>
+ Đoạn Script để xử lý <see>ClientScriptEvent</see> ở trên
+ </summary>
+ <value></value>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:SV.Portal.UI.Utils.CreateTabTree(System.Collections.ArrayList@,System.Int32,System.Collections.ArrayList@,System.String)">
+ <summary>
+ Bind array list tab to array list tree
+ </summary>
+ <param name="arrTab"></param>
+ <param name="KeyValue"></param>
+ <param name="arrReturn"></param>
+ <param name="sHeader"></param>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

@@ -1,0 +1,11 @@
+﻿#ctl00_cphMain_ctl00_RightPane 
+{
+	float:left;
+}
+
+#ctl00_cphMain_ctl00_LeftPane 
+{
+	float:left;
+		width:200px;
+
+}
